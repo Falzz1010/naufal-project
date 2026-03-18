@@ -1,0 +1,2 @@
+APP_URL=https://naufal-story-app.netlify.app/
+MAP_SERVICE_API_KEY=not_required_for_osm_and_esri
